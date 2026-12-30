@@ -9,14 +9,15 @@ Buchungs-App für das Ferienhaus Gripsholm, für iPhone und iPad.
 3. Unter „Settings“ und „Pages“ bei „Branch“ `main` und `/ (root)` wählen und speichern. Nach ein bis zwei Minuten steht dort die Internetadresse.
 4. Die Adresse in Safari öffnen, auf „Teilen“ tippen und „Zum Home-Bildschirm“ wählen. Die App danach immer über dieses Symbol öffnen.
 
-## Daten
+## Konto und Daten
 
-- Alle Eingaben liegen nur auf dem jeweiligen Gerät, nicht auf GitHub. Es gibt keinen automatischen Abgleich zwischen Geräten.
-- Unter „Optionen“ lassen sich die Daten sichern und auf einem anderen Gerät laden.
+- Die App öffnet sich erst nach der Anmeldung. Konten werden in der Firebase-Konsole unter „Authentication“ und „Users“ angelegt.
+- Alle Buchungen liegen in Firebase (Cloud Firestore), nicht auf GitHub. Zugriff haben nur die Konten, die in den Firestore-Regeln stehen.
+- Der `apiKey` in `firebase.js` ist nicht geheim. Er bezeichnet nur das Projekt. Geschützt sind die Daten durch Anmeldung und Regeln.
 - **Sicherungsdateien nie hier hochladen.** Sie enthalten Gästedaten.
 
 ## Aktualisieren
 
 Neue Dateien über die alten hochladen. Die gespeicherten Daten bleiben erhalten.
 
-Ortsverzeichnis: GeoNames, CC BY 4.0. PDF: jsPDF, jsPDF-AutoTable (MIT), PDF.js (Apache 2.0). Schrift: Liberation Sans (SIL OFL 1.1).
+Ortsverzeichnis: GeoNames, CC BY 4.0. PDF: jsPDF, jsPDF-AutoTable (MIT), PDF.js (Apache 2.0). Anmeldung und Speicher: Firebase JavaScript SDK (Apache 2.0). Schrift: Liberation Sans (SIL OFL 1.1).
