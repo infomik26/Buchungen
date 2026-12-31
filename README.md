@@ -20,4 +20,4 @@ Buchungs-App für das Ferienhaus Gripsholm, für iPhone und iPad.
 
 Neue Dateien über die alten hochladen. Die gespeicherten Daten bleiben erhalten.
 
-Ortsverzeichnis: GeoNames, CC BY 4.0. PDF: jsPDF, jsPDF-AutoTable (MIT), PDF.js (Apache 2.0). Anmeldung und Speicher: Firebase JavaScript SDK (Apache 2.0). Schrift: Liberation Sans (SIL OFL 1.1).
+Ortsverzeichnis: GeoNames, CC BY 4.0. PDF: jsPDF, jsPDF-AutoTable (MIT), PDF.js (Apache 2.0), qrcode-generator (MIT). Anmeldung und Speicher: Firebase JavaScript SDK (Apache 2.0). Schrift: Liberation Sans (SIL OFL 1.1).
