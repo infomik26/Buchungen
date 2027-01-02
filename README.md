@@ -14,6 +14,7 @@ Buchungs-App für das Ferienhaus Gripsholm, für iPhone und iPad.
 - Die App öffnet sich erst nach der Anmeldung. Konten werden in der Firebase-Konsole unter „Authentication“ und „Users“ angelegt.
 - Alle Buchungen liegen in Firebase (Cloud Firestore), nicht auf GitHub. Zugriff haben nur die Konten, die in den Firestore-Regeln stehen.
 - Der `apiKey` in `firebase.js` ist nicht geheim. Er bezeichnet nur das Projekt. Geschützt sind die Daten durch Anmeldung und Regeln.
+- Direktes Senden über Gmail: Die Google-Client-ID trägst du in der App unter „Optionen“ ein. Im Google-Projekt muss die Gmail API eingeschaltet sein. Die App darf nur senden, nicht lesen.
 - **Sicherungsdateien nie hier hochladen.** Sie enthalten Gästedaten.
 
 ## Aktualisieren
